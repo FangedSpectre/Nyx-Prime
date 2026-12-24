@@ -20,4 +20,4 @@ See `docs/OVERVIEW.md` and `docs/ROADMAP.md`.
 
 ## Authority
 
-Fang (Dan Newton) is the final human authority. Merges are Fang's tap.
+Fang is the final human authority. Merges are Fang's tap.
